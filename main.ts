@@ -15,6 +15,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// One line, 123 characters, written verbatim to /output/entry.txt.
 const LINE =
   "Earth gets 1 star: teeth get one replacement; toenails get lifetime support, presumably so I can keep eating through socks.";
 
