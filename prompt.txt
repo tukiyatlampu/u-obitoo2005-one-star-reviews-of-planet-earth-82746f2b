@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b ("One-Star Reviews of Planet Earth", $2, free, deadline 2 Dec 2026 21:55 WIB).
+
+Gate from the kit (competition.yaml): one plain-text line, 1 to 159 characters, UTF-8, not only whitespace. Judge (z-ai/glm-5.3-flash, Swiss pairwise) weighs, in order: (1) a 1-star review of Planet Earth that reads as a review; (2) the bigger laugh from the observation itself; (3) a specific, recognisable complaint — a concrete flaw a reader has met, not a vague grumble about weather, traffic or Mondays; (4) one line, a clear turn, tight wording; (5) a fresh angle that still amuses on a second read.
+
+Entry (123 chars, one sentence): "Earth gets 1 star: teeth get one replacement; toenails get lifetime support, presumably so I can keep eating through socks."
+
+Approach: a specific bodily complaint (one replacement set of teeth versus lifetime toenail support) with a second beat that reframes the flaw as a design choice — the support exists so we keep eating through socks. Drafted by gpt-6.1-sol Mode MAX, judged 89/100 as harsh critic; fix: the BBC/Attenborough tag distracted from the complaint, removed so the line stays on the flaw.
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate (including exactly one sentence), writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write (this session), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
